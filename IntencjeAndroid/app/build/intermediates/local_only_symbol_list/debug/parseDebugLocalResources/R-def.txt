@@ -1,0 +1,15 @@
+R_DEF: Internal format may change without notice
+local
+id btnOtworzDane
+id btnOtworzStrone
+id btnPokazGPS
+id btnStartGPS
+id btnStopGPS
+id poleAdresuWWW
+id tekstImieniaNazwiska
+id tekstPowrotu
+id wartoscDlugosci
+id wartoscSzerokosci
+layout activity_main
+layout activity_second
+layout activity_third

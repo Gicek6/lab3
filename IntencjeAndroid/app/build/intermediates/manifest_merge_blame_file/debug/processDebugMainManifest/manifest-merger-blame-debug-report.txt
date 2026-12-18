@@ -1,0 +1,62 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="pl.edu.zse.intencje"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+11-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:4:5-79
+11-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:4:22-76
+12    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+12-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:5:5-81
+12-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:5:22-78
+13
+14    <application
+14-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:7:5-27:19
+15        android:allowBackup="true"
+15-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:8:9-35
+16        android:debuggable="true"
+17        android:extractNativeLibs="false"
+18        android:label="Intencje"
+18-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:9:9-33
+19        android:supportsRtl="true"
+19-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:10:9-35
+20        android:testOnly="true"
+21        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+21-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:11:9-72
+22        <activity
+22-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:13:9-15:40
+23            android:name="pl.edu.zse.intencje.ThirdActivity"
+23-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:14:13-42
+24            android:exported="false" />
+24-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:15:13-37
+25        <activity
+25-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:16:9-18:40
+26            android:name="pl.edu.zse.intencje.SecondActivity"
+26-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:17:13-43
+27            android:exported="false" />
+27-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:18:13-37
+28        <activity
+28-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:19:9-26:20
+29            android:name="pl.edu.zse.intencje.MainActivity"
+29-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:20:13-41
+30            android:exported="true" >
+30-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:21:13-36
+31            <intent-filter>
+31-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:22:13-25:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:23:17-69
+32-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:23:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:24:17-77
+34-->C:\Users\Gracjan\Downloads\IntencjeAndroid\app\src\main\AndroidManifest.xml:24:27-74
+35            </intent-filter>
+36        </activity>
+37    </application>
+38
+39</manifest>

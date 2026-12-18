@@ -1,0 +1,13 @@
+pl.edu.zse.intencje:layout/activity_second = 0x7f020001
+pl.edu.zse.intencje:layout/activity_main = 0x7f020000
+pl.edu.zse.intencje:id/btnStopGPS = 0x7f010004
+pl.edu.zse.intencje:id/wartoscSzerokosci = 0x7f010009
+pl.edu.zse.intencje:layout/activity_third = 0x7f020002
+pl.edu.zse.intencje:id/tekstPowrotu = 0x7f010007
+pl.edu.zse.intencje:id/tekstImieniaNazwiska = 0x7f010006
+pl.edu.zse.intencje:id/btnOtworzDane = 0x7f010000
+pl.edu.zse.intencje:id/poleAdresuWWW = 0x7f010005
+pl.edu.zse.intencje:id/btnStartGPS = 0x7f010003
+pl.edu.zse.intencje:id/btnPokazGPS = 0x7f010002
+pl.edu.zse.intencje:id/btnOtworzStrone = 0x7f010001
+pl.edu.zse.intencje:id/wartoscDlugosci = 0x7f010008

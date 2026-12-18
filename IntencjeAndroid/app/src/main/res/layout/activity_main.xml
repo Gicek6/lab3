@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="INTENCJE ANDROID"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnOtworzDane"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Wywołaj aktywność z imieniem i nazwiskiem" />
+
+        <Button
+            android:id="@+id/btnOtworzStrone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Otwórz aplikację obsługującą podany adres URL" />
+
+        <Button
+            android:id="@+id/btnPokazGPS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Wyświetl aktywność z położeniem (GPS)" />
+
+        <EditText
+            android:id="@+id/poleAdresuWWW"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="https://"
+            android:inputType="textUri"
+            android:singleLine="true"
+            android:autofillHints="url" />
+    </LinearLayout>
+</ScrollView>
